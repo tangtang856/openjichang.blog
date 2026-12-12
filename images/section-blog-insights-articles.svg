@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="博客专栏暗黑插图">
+  <rect width="800" height="450" fill="#09090b"/>
+  <rect x="28" y="28" width="744" height="394" rx="18" fill="#11131a" stroke="#334155" stroke-width="2"/>
+  <text x="64" y="88" fill="#fbbf24" font-family="monospace, PingFang SC, sans-serif" font-size="16" font-weight="700">BLOG // 防坑观察与更新日志</text>
+  <text x="64" y="140" fill="#f8fafc" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="31" font-weight="800">风险信号清单与站点维护规范</text>
+  <g transform="translate(64, 198)" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="0" y="0" width="672" height="46" rx="10" fill="#171a24" stroke="#334155"/>
+    <text x="20" y="29" fill="#e2e8f0" font-size="15">• 7 个低价年付高危信号与跑路风险识别清单</text>
+    <rect x="0" y="60" width="672" height="46" rx="10" fill="#171a24" stroke="#334155"/>
+    <text x="20" y="89" fill="#e2e8f0" font-size="15">• 主力月付 + 按量不限时备用组合实战策略</text>
+    <rect x="0" y="120" width="672" height="46" rx="10" fill="#171a24" stroke="#334155"/>
+    <text x="20" y="149" fill="#e2e8f0" font-size="15">• openjichang.blog 核验日期与纯 HTML 维护规范</text>
+  </g>
+</svg>

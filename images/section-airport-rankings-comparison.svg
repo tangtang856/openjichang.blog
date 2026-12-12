@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="机场排行暗黑评分图">
+  <rect width="800" height="450" fill="#09090b"/>
+  <rect x="28" y="28" width="744" height="394" rx="18" fill="#11131a" stroke="#334155" stroke-width="2"/>
+  <text x="64" y="88" fill="#34d399" font-family="monospace, PingFang SC, sans-serif" font-size="16" font-weight="700">RANKINGS // 四维公开评分</text>
+  <text x="64" y="140" fill="#f8fafc" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="31" font-weight="800">可复核权重模型与横向对比</text>
+  <g transform="translate(64, 192)" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">
+    <text x="0" y="22" fill="#e2e8f0" font-weight="600">稳定性与可用率 (35%)</text>
+    <rect x="216" y="6" width="450" height="22" rx="6" fill="#1e293b"/>
+    <rect x="216" y="6" width="386" height="22" rx="6" fill="#10b981"/>
+    <text x="0" y="68" fill="#e2e8f0" font-weight="600">晚高峰速率与延迟 (25%)</text>
+    <rect x="216" y="52" width="450" height="22" rx="6" fill="#1e293b"/>
+    <rect x="216" y="52" width="325" height="22" rx="6" fill="#06b6d4"/>
+    <text x="0" y="114" fill="#e2e8f0" font-weight="600">性价比与透明度 (20%)</text>
+    <rect x="216" y="98" width="450" height="22" rx="6" fill="#1e293b"/>
+    <rect x="216" y="98" width="275" height="22" rx="6" fill="#3b82f6"/>
+    <text x="0" y="160" fill="#e2e8f0" font-weight="600">运维口碑与文档 (20%)</text>
+    <rect x="216" y="144" width="450" height="22" rx="6" fill="#1e293b"/>
+    <rect x="216" y="144" width="248" height="22" rx="6" fill="#f59e0b"/>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img" aria-label="OpenJichang 知识库内容结构示意图">
+  <rect width="800" height="520" rx="16" fill="#f1f5f9"/>
+  <rect x="36" y="36" width="728" height="448" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="64" y="64" width="672" height="64" rx="10" fill="#0f766e"/>
+  <text x="400" y="103" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700">核心主题：首选机场推荐与知识体系</text>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="64" y="156" width="208" height="132" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="168" y="206" text-anchor="middle" fill="#0f766e" font-size="20" font-weight="700">1. 基础知识</text>
+    <text x="168" y="240" text-anchor="middle" fill="#475569" font-size="15">中转 / IEPL / 协议</text>
+    <text x="168" y="264" text-anchor="middle" fill="#475569" font-size="15">倍率与安全要点</text>
+
+    <rect x="296" y="156" width="208" height="132" rx="10" fill="#eff6ff" stroke="#bfdbfe"/>
+    <text x="400" y="206" text-anchor="middle" fill="#1d4ed8" font-size="20" font-weight="700">2. 筛选对比</text>
+    <text x="400" y="240" text-anchor="middle" fill="#475569" font-size="15">按场景推荐与排行</text>
+    <text x="400" y="264" text-anchor="middle" fill="#475569" font-size="15">公开口径与复测</text>
+
+    <rect x="528" y="156" width="208" height="132" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="632" y="206" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700">3. 实测与教程</text>
+    <text x="632" y="240" text-anchor="middle" fill="#475569" font-size="15">客户端配置指南</text>
+    <text x="632" y="264" text-anchor="middle" fill="#475569" font-size="15">排障与避坑经验</text>
+  </g>
+  <rect x="64" y="318" width="672" height="134" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="92" y="356" fill="#0f172a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">内容维护标准</text>
+  <text x="92" y="390" fill="#334155" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">• 每篇文章均提供摘要、目录、发布与更新日期及信息来源说明</text>
+  <text x="92" y="422" fill="#334155" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">• 兼顾搜索引擎结构化索引与生成式搜索（GEO）的清晰引用体验</text>
+</svg>

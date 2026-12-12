@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>常见代理协议、流量倍率与订阅安全：新手必看术语手册 | OpenJichang</title>
+  <meta name="description" content="梳理 Shadowsocks、Trojan、VLESS、Hysteria2 协议特点，解释流量倍率、设备数与订阅安全注意事项。">
+  <link rel="canonical" href="https://openjichang.blog/wiki/protocol-and-multiplier-guide.html">
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+  <div class="cmd-header-outer"><header class="cmd-header"><a class="cmd-brand" href="../index.html"><span class="brand-dot" aria-hidden="true">OJ</span><span>便宜机场</span></a><nav class="cmd-nav"><a href="../index.html">首页</a><a href="../wiki/index.html" aria-current="page">知识库</a><a href="../recommendations/index.html">机场推荐</a><a href="../rankings/index.html">机场排行</a><a href="../reviews/index.html">机场测评</a><a href="../tutorials/index.html">使用教程</a><a href="../blog/index.html">博客文章</a></nav><div class="cmd-actions"><details class="contact-menu"><summary>✉ 联络我们</summary><div class="contact-popover" role="dialog" aria-label="官方联络方式"><div class="contact-pop-head"><strong>商务合作与读者联络</strong><span>机场评测收录、专属优惠合作、选型咨询与内容勘误，通常 24 小时内回复。</span></div><div class="contact-btn-stack"><a class="contact-channel-btn" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer"><span class="ch-title"><span>✈ Telegram 即时联络</span><span>直达 →</span></span><span class="ch-val">@xintangtang</span><span class="ch-sub">商务合作、测评排期与快速咨询优先</span></a><a class="contact-channel-btn" href="mailto:xintangtang888@gmail.com"><span class="ch-title"><span>✉ Gmail 商务邮箱</span><span>发邮件 →</span></span><span class="ch-val">xintangtang888@gmail.com</span><span class="ch-sub">正式合作资料投递、版权与勘误反馈</span></a></div><div class="contact-pop-foot"><span>官方直连 · 安全可靠</span><a href="../contact.html">完整联络说明 →</a></div></div></details><a class="cmd-search" href="../search.html"><span>⌕</span><span>搜索</span></a></div></header></div>
+
+  <main id="main-content" class="page-main">
+    <div class="wrap">
+      <nav class="crumb" aria-label="面包屑导航"><ol><li><a href="../index.html">首页</a></li><li><a href="index.html">知识库</a></li><li><span aria-current="page">协议、倍率与订阅安全</span></li></ol></nav>
+      <div class="reader-grid">
+        <article class="reader-card">
+          <header class="reader-head">
+            <a class="card-tag" href="index.html">知识库</a>
+            <h1>常见代理协议、流量倍率与订阅安全：新手必看术语手册</h1>
+            <p class="reader-summary">速查 SS、Trojan、VLESS、Hysteria2 协议特点、流量倍率规则与订阅安全要点。</p>
+            <div class="meta-bar"><span>作者：OpenJichang 编辑部</span><span>发布：2027-10-02</span><span>更新：2027-12-05</span></div>
+          </header>
+          <div class="prose">
+            <h2 id="s1">一、常见传输协议速查</h2>
+            <div class="table-box"><table><thead><tr><th>协议名称</th><th>主要特点</th><th>客户端兼容性</th><th>常见用途</th></tr></thead><tbody><tr><td>Shadowsocks (SS / 2022)</td><td>轻量、开销小、配合专线稳定</td><td>极高</td><td>中转与专线主力</td></tr><tr><td>Trojan</td><td>伪装 HTTPS/TLS，稳定度高</td><td>很高</td><td>公网中转与常规节点</td></tr><tr><td>VLESS (Reality 等)</td><td>现代架构、扩展性强</td><td>需新版 Mihomo / Sing-box</td><td>新一代直连与中转</td></tr><tr><td>Hysteria2</td><td>基于 QUIC/UDP，弱网吞吐强</td><td>需新版客户端</td><td>丢包网络补强节点</td></tr></tbody></table></div>
+            <h2 id="s2">二、倍率与订阅安全</h2>
+            <p>节点名后的 <code>[1x]</code>/<code>[2x]</code>/<code>[0.5x]</code> 决定实际流量扣减比例；订阅链接等同账号凭证，切勿公开分享。客户端导入见 <a href="../tutorials/clash-verge-setup-guide.html">Clash Verge Rev 教程</a>。</p>
+          </div>
+          <aside class="note-amber"><strong>信息来源与核验说明</strong>协议支持随开源内核持续更新。（最近核验日期：2027-12-05）</aside>
+        
+          <!-- ARTICLE_NAV_START -->
+          <nav class="article-pager" aria-label="上一篇与下一篇文章">
+            <a class="pager-card" href="airport-service-basics.html" rel="prev">
+              <span class="pager-dir">← 上一篇</span>
+              <span class="pager-title">机场服务基础知识：直连、中转与 IEPL 专线有什么区别？</span>
+            </a>
+            <a class="pager-card pager-card-next" href="iepl-vs-iplc-explained.html" rel="next">
+              <span class="pager-dir">下一篇 →</span>
+              <span class="pager-title">IEPL 与 IPLC 专线有什么区别？企业级跨境通道原理解析</span>
+            </a>
+          </nav>
+
+          <section class="cross-links" aria-label="延伸阅读与热门内链">
+            <div class="cross-links-head">
+              <h2>继续探索 · 跨栏目精选推荐</h2>
+              <a href="../index.html#brand-matrix" style="font-size:0.84rem; font-weight:600;">查看 16 大品牌总表 →</a>
+            </div>
+            <div class="cross-grid"><a class="cross-item" href="../recommendations/preferred-airport-selection-guide.html"><small>机场推荐</small>首选机场推荐怎么选：16 大品牌场景决策</a><a class="cross-item" href="../tutorials/clash-verge-setup-guide.html"><small>使用教程</small>Clash Verge Rev 与主流客户端订阅配置</a><a class="cross-item" href="../rankings/2027-airport-ranking-methodology.html"><small>机场排行</small>2027 16 大机场综合排行榜</a></div>
+          </section>
+
+          <div class="quick-bar" aria-label="快捷导航">
+            <div class="quick-bar-links">
+              <a class="pill-item" href="index.html">返回知识库列表</a>
+              <a class="pill-item" href="../index.html">返回首页</a>
+              <a class="pill-item" href="../search.html">站内搜索</a>
+              <a class="pill-item" href="../tags.html">标签索引</a>
+            </div>
+            <a class="pill-item" href="#top">回到顶部 ↑</a>
+          </div>
+          <!-- ARTICLE_NAV_END -->
+        </article>
+        <aside class="side-rail">
+          <nav class="rail-card"><h2>On This Page</h2><ul class="rail-links"><li><a href="#s1">一、常见传输协议速查</a></li><li><a href="#s2">二、倍率与订阅安全</a></li></ul></nav>
+          <div class="rail-card"><h2>Related Docs</h2><ul class="rail-links"><li><a href="airport-service-basics.html">直连、中转与专线区别</a></li><li><a href="../tutorials/clash-verge-setup-guide.html">Clash Verge Rev 教程</a></li></ul></div>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-row"><span>© 2027 OpenJichang 知识库 (openjichang.blog)</span><nav class="footer-nav"><a href="../index.html">首页</a><a href="index.html">知识库</a></nav></div></footer>
+</body>
+</html>

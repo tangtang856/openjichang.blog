@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="知识库暗黑架构图">
+  <rect width="800" height="450" fill="#09090b"/>
+  <rect x="28" y="28" width="744" height="394" rx="18" fill="#11131a" stroke="#334155" stroke-width="2"/>
+  <text x="64" y="88" fill="#34d399" font-family="monospace, PingFang SC, sans-serif" font-size="16" font-weight="700">WIKI // 基础架构与协议</text>
+  <text x="64" y="140" fill="#f8fafc" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="31" font-weight="800">直连 · 公网中转 · IEPL 专线</text>
+  <g transform="translate(64, 190)" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="0" y="0" width="210" height="150" rx="12" fill="#171a24" stroke="#334155"/>
+    <text x="20" y="42" fill="#34d399" font-size="18" font-weight="700">线路架构</text>
+    <text x="20" y="78" fill="#cbd5e1" font-size="14">直连 vs 中转 vs 专线</text>
+    <text x="20" y="106" fill="#94a3b8" font-size="13">晚高峰抗抖动对比</text>
+    <rect x="230" y="0" width="210" height="150" rx="12" fill="#171a24" stroke="#334155"/>
+    <text x="250" y="42" fill="#38bdf8" font-size="18" font-weight="700">传输协议</text>
+    <text x="250" y="78" fill="#cbd5e1" font-size="14">SS / Trojan / VLESS</text>
+    <text x="250" y="106" fill="#94a3b8" font-size="13">Hysteria2 兼容速查</text>
+    <rect x="460" y="0" width="212" height="150" rx="12" fill="#171a24" stroke="#334155"/>
+    <text x="480" y="42" fill="#fbbf24" font-size="18" font-weight="700">倍率与安全</text>
+    <text x="480" y="78" fill="#cbd5e1" font-size="14">等效流量换算公式</text>
+    <text x="480" y="106" fill="#94a3b8" font-size="13">订阅 Token 防泄露</text>
+  </g>
+</svg>

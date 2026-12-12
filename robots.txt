@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# 站点地图
+Sitemap: https://openjichang.blog/sitemap.xml
+
+# 生成式搜索与 AI 助手站点索引
+# https://openjichang.blog/llms.txt

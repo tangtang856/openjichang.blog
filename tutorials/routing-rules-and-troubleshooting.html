@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>分流规则优化、DNS 泄漏检查与常见断流故障排查指南 | OpenJichang</title>
+  <meta name="description" content="按由近及远的五步排障顺序，3 分钟定位断流、延迟异常与分流误判问题。">
+  <link rel="canonical" href="https://openjichang.blog/tutorials/routing-rules-and-troubleshooting.html">
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+  <div class="cmd-header-outer"><header class="cmd-header"><a class="cmd-brand" href="../index.html"><span class="brand-dot" aria-hidden="true">OJ</span><span>便宜机场</span></a><nav class="cmd-nav"><a href="../index.html">首页</a><a href="../wiki/index.html">知识库</a><a href="../recommendations/index.html">机场推荐</a><a href="../rankings/index.html">机场排行</a><a href="../reviews/index.html">机场测评</a><a href="../tutorials/index.html" aria-current="page">使用教程</a><a href="../blog/index.html">博客文章</a></nav><div class="cmd-actions"><details class="contact-menu"><summary>✉ 联络我们</summary><div class="contact-popover" role="dialog" aria-label="官方联络方式"><div class="contact-pop-head"><strong>商务合作与读者联络</strong><span>机场评测收录、专属优惠合作、选型咨询与内容勘误，通常 24 小时内回复。</span></div><div class="contact-btn-stack"><a class="contact-channel-btn" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer"><span class="ch-title"><span>✈ Telegram 即时联络</span><span>直达 →</span></span><span class="ch-val">@xintangtang</span><span class="ch-sub">商务合作、测评排期与快速咨询优先</span></a><a class="contact-channel-btn" href="mailto:xintangtang888@gmail.com"><span class="ch-title"><span>✉ Gmail 商务邮箱</span><span>发邮件 →</span></span><span class="ch-val">xintangtang888@gmail.com</span><span class="ch-sub">正式合作资料投递、版权与勘误反馈</span></a></div><div class="contact-pop-foot"><span>官方直连 · 安全可靠</span><a href="../contact.html">完整联络说明 →</a></div></div></details><a class="cmd-search" href="../search.html"><span>⌕</span><span>搜索</span></a></div></header></div>
+
+  <main id="main-content" class="page-main">
+    <div class="wrap">
+      <nav class="crumb" aria-label="面包屑导航"><ol><li><a href="../index.html">首页</a></li><li><a href="index.html">使用教程</a></li><li><span aria-current="page">分流规则与断流排障</span></li></ol></nav>
+      <div class="reader-grid">
+        <article class="reader-card">
+          <header class="reader-head">
+            <a class="card-tag card-tag-amber" href="index.html">使用教程</a>
+            <h1>分流规则优化、DNS 泄漏检查与常见断流故障排查指南</h1>
+            <p class="reader-summary">按五步标准顺序快速定位本地网络、时钟误差、插件冲突与分流误判。</p>
+            <div class="meta-bar"><span>作者：OpenJichang 编辑部</span><span>发布：2027-11-20</span><span>更新：2027-12-08</span></div>
+          </header>
+          <div class="prose">
+            <h2 id="s1">一、五步标准排障表</h2>
+            <div class="table-box"><table><thead><tr><th>步骤</th><th>检查内容</th><th>处理方式</th></tr></thead><tbody><tr><td>1. 本地宽带</td><td>关闭代理后国内网页是否正常</td><td>重启光猫或路由器</td></tr><tr><td>2. 冲突软件</td><td>是否同时运行多个代理软件或浏览器插件</td><td>仅保留单一主客户端</td></tr><tr><td>3. 系统时间</td><td>系统时钟是否偏差超过 1 分钟</td><td>开启系统自动同步时间</td></tr><tr><td>4. 节点订阅</td><td>单节点超时还是全部超时</td><td>手动更新订阅并切换地区节点</td></tr><tr><td>5. 分流日志</td><td>仅个别站点异常</td><td>查看 Connections 日志核对命中规则</td></tr></tbody></table></div>
+            <p>初次配置请先查看 <a href="clash-verge-setup-guide.html">Clash Verge Rev 订阅配置教程</a>。</p>
+          </div>
+          <aside class="note-amber"><strong>信息来源与核验说明</strong>适用于常见 Clash/Mihomo、Sing-box 规则分流客户端。（最近核验日期：2027-12-08）</aside>
+        
+          <!-- ARTICLE_NAV_START -->
+          <nav class="article-pager" aria-label="上一篇与下一篇文章">
+            <a class="pager-card" href="clash-verge-setup-guide.html" rel="prev">
+              <span class="pager-dir">← 上一篇</span>
+              <span class="pager-title">Clash Verge Rev 与主流客户端订阅配置教程（Windows / macOS）</span>
+            </a>
+            <a class="pager-card pager-card-next" href="win-clash-verge-install.html" rel="next">
+              <span class="pager-dir">下一篇 →</span>
+              <span class="pager-title">Windows 安装与配置 Clash Verge Rev 完整图文步骤</span>
+            </a>
+          </nav>
+
+          <section class="cross-links" aria-label="延伸阅读与热门内链">
+            <div class="cross-links-head">
+              <h2>继续探索 · 跨栏目精选推荐</h2>
+              <a href="../index.html#brand-matrix" style="font-size:0.84rem; font-weight:600;">查看 16 大品牌总表 →</a>
+            </div>
+            <div class="cross-grid"><a class="cross-item" href="../rankings/2027-airport-ranking-methodology.html"><small>机场排行</small>2027 16 大机场综合排行榜与价格总览</a><a class="cross-item" href="../reviews/breezenet-2027-deep-review.html"><small>机场测评</small>#1 微风网络 Breezenet 测速与解锁实录</a><a class="cross-item" href="../wiki/protocol-and-multiplier-guide.html"><small>知识库</small>常见代理协议、流量倍率与订阅安全手册</a></div>
+          </section>
+
+          <div class="quick-bar" aria-label="快捷导航">
+            <div class="quick-bar-links">
+              <a class="pill-item" href="index.html">返回使用教程列表</a>
+              <a class="pill-item" href="../index.html">返回首页</a>
+              <a class="pill-item" href="../search.html">站内搜索</a>
+              <a class="pill-item" href="../tags.html">标签索引</a>
+            </div>
+            <a class="pill-item" href="#top">回到顶部 ↑</a>
+          </div>
+          <!-- ARTICLE_NAV_END -->
+        </article>
+        <aside class="side-rail">
+          <nav class="rail-card"><h2>On This Page</h2><ul class="rail-links"><li><a href="#s1">一、五步标准排障表</a></li></ul></nav>
+          <div class="rail-card"><h2>Related Docs</h2><ul class="rail-links"><li><a href="clash-verge-setup-guide.html">Clash Verge Rev 配置教程</a></li><li><a href="../wiki/protocol-and-multiplier-guide.html">协议与倍率手册</a></li></ul></div>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-row"><span>© 2027 OpenJichang 知识库 (openjichang.blog)</span><nav class="footer-nav"><a href="../index.html">首页</a><a href="index.html">使用教程</a></nav></div></footer>
+</body>
+</html>

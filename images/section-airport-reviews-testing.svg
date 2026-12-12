@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="机场测评暗黑曲线图">
+  <rect width="800" height="450" fill="#09090b"/>
+  <rect x="28" y="28" width="744" height="394" rx="18" fill="#11131a" stroke="#334155" stroke-width="2"/>
+  <text x="64" y="88" fill="#34d399" font-family="monospace, PingFang SC, sans-serif" font-size="16" font-weight="700">REVIEWS // 结构化实测记录</text>
+  <text x="64" y="140" fill="#f8fafc" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="31" font-weight="800">平峰 vs 晚高峰延迟与吞吐观察</text>
+  <g transform="translate(64, 190)">
+    <rect x="0" y="0" width="672" height="172" rx="12" fill="#09090b" stroke="#1e293b"/>
+    <polyline fill="none" stroke="#10b981" stroke-width="4" points="28,136 130,96 232,102 334,58 436,68 538,46 640,36"/>
+    <polyline fill="none" stroke="#f59e0b" stroke-width="3" stroke-dasharray="7 5" points="28,148 130,126 232,130 334,104 436,112 538,96 640,90"/>
+    <text x="28" y="30" fill="#94a3b8" font-family="PingFang SC, sans-serif" font-size="14">绿实线：专线晚高峰可用率趋势   黄虚线：基准对照</text>
+  </g>
+</svg>

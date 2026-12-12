@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="客户端配置暗黑流程图">
+  <rect width="800" height="450" fill="#09090b"/>
+  <rect x="28" y="28" width="744" height="394" rx="18" fill="#11131a" stroke="#334155" stroke-width="2"/>
+  <text x="64" y="88" fill="#34d399" font-family="monospace, PingFang SC, sans-serif" font-size="16" font-weight="700">TUTORIALS // 客户端配置</text>
+  <text x="64" y="140" fill="#f8fafc" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="31" font-weight="800">四步导入订阅与五步断流排障</text>
+  <g transform="translate(64, 200)" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16">
+    <rect x="0" y="0" width="152" height="120" rx="12" fill="#171a24" stroke="#10b981" stroke-opacity="0.45"/>
+    <text x="76" y="48" text-anchor="middle" fill="#34d399" font-weight="800">01</text>
+    <text x="76" y="84" text-anchor="middle" fill="#e2e8f0">安装客户端</text>
+    <rect x="172" y="0" width="152" height="120" rx="12" fill="#171a24" stroke="#334155"/>
+    <text x="248" y="48" text-anchor="middle" fill="#38bdf8" font-weight="800">02</text>
+    <text x="248" y="84" text-anchor="middle" fill="#e2e8f0">导入订阅</text>
+    <rect x="344" y="0" width="152" height="120" rx="12" fill="#171a24" stroke="#334155"/>
+    <text x="420" y="48" text-anchor="middle" fill="#38bdf8" font-weight="800">03</text>
+    <text x="420" y="84" text-anchor="middle" fill="#e2e8f0">规则分流</text>
+    <rect x="516" y="0" width="152" height="120" rx="12" fill="#171a24" stroke="#334155"/>
+    <text x="592" y="48" text-anchor="middle" fill="#fbbf24" font-weight="800">04</text>
+    <text x="592" y="84" text-anchor="middle" fill="#e2e8f0">测速排障</text>
+  </g>
+</svg>

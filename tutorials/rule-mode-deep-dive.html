@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clash / Mihomo 规则模式（Rule）深度定制与优先级详解 | 使用教程 - OpenJichang</title>
+  <meta name="description" content="面向 规则进阶 用户的 规则分流 实操教程：Clash / Mihomo 规则模式（Rule）深度定制与优先级详解，包含前置准备、分步配置、规则优化与常见报错排查。">
+  <link rel="canonical" href="https://openjichang.blog/tutorials/rule-mode-deep-dive.html">
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <meta property="og:site_name" content="OpenJichang 知识库">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Clash / Mihomo 规则模式（Rule）深度定制与优先级详解">
+  <meta property="og:description" content="面向 规则进阶 用户的 规则分流 实操教程：Clash / Mihomo 规则模式（Rule）深度定制与优先级详解，包含前置准备、分步配置、规则优化与常见报错排查。">
+  <meta property="og:url" content="https://openjichang.blog/tutorials/rule-mode-deep-dive.html">
+  <meta property="og:image" content="https://openjichang.blog/images/section-client-setup-tutorials.svg">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Clash / Mihomo 规则模式（Rule）深度定制与优先级详解","description":"面向 规则进阶 用户的 规则分流 实操教程：Clash / Mihomo 规则模式（Rule）深度定制与优先级详解，包含前置准备、分步配置、规则优化与常见报错排查。","url":"https://openjichang.blog/tutorials/rule-mode-deep-dive.html","datePublished":"2027-12-08","dateModified":"2027-12-12","inLanguage":"zh-CN","articleSection":"使用教程","author":{"@type":"Organization","name":"OpenJichang 编辑部"}}</script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+  <div class="cmd-header-outer">
+    <header class="cmd-header">
+      <a class="cmd-brand" href="../index.html"><span class="brand-dot" aria-hidden="true">OJ</span><span>便宜机场</span></a>
+      <nav class="cmd-nav" aria-label="主导航"><a href="../index.html">首页</a><a href="../wiki/index.html">知识库</a><a href="../recommendations/index.html">机场推荐</a><a href="../rankings/index.html">机场排行</a><a href="../reviews/index.html">机场测评</a><a href="../tutorials/index.html" aria-current="page">使用教程</a><a href="../blog/index.html">博客文章</a></nav>
+      <div class="cmd-actions"><details class="contact-menu"><summary>✉ 联络我们</summary><div class="contact-popover" role="dialog" aria-label="官方联络方式"><div class="contact-pop-head"><strong>商务合作与读者联络</strong><span>机场评测收录、专属优惠合作、选型咨询与内容勘误，通常 24 小时内回复。</span></div><div class="contact-btn-stack"><a class="contact-channel-btn" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer"><span class="ch-title"><span>✈ Telegram 即时联络</span><span>直达 →</span></span><span class="ch-val">@xintangtang</span><span class="ch-sub">商务合作、测评排期与快速咨询优先</span></a><a class="contact-channel-btn" href="mailto:xintangtang888@gmail.com"><span class="ch-title"><span>✉ Gmail 商务邮箱</span><span>发邮件 →</span></span><span class="ch-val">xintangtang888@gmail.com</span><span class="ch-sub">正式合作资料投递、版权与勘误反馈</span></a></div><div class="contact-pop-foot"><span>官方直连 · 安全可靠</span><a href="../contact.html">完整联络说明 →</a></div></div></details>
+        <a class="cmd-search" href="../search.html"><span>⌕</span><span>搜索</span></a>
+        <details class="mob-menu"><summary>菜单</summary><nav class="mob-panel"><ul class="mob-list"><li><a href="../index.html">首页</a></li><li><a href="../wiki/index.html">知识库</a></li><li><a href="../recommendations/index.html">机场推荐</a></li><li><a href="../rankings/index.html">机场排行</a></li><li><a href="../reviews/index.html">机场测评</a></li><li><a href="../tutorials/index.html" aria-current="page">使用教程</a></li><li><a href="../blog/index.html">博客文章</a></li><li><a href="../search.html">站内搜索</a></li></ul></nav></details>
+      </div>
+    </header>
+  </div>
+
+  <main id="main-content" class="page-main">
+    <div class="wrap">
+      <nav class="crumb" aria-label="面包屑导航"><ol><li><a href="../index.html">首页</a></li><li><a href="index.html">使用教程</a></li><li><span aria-current="page">Clash / Mihomo 规则模式（Rule）深度定制与优先级详解</span></li></ol></nav>
+      <div class="reader-grid">
+        <article class="reader-card">
+          <header class="reader-head">
+            <a class="card-tag card-tag-amber" href="index.html">使用教程</a>
+            <h1>Clash / Mihomo 规则模式（Rule）深度定制与优先级详解</h1>
+            <p class="reader-summary">面向 规则进阶 用户的 规则分流 实操教程：Clash / Mihomo 规则模式（Rule）深度定制与优先级详解，包含前置准备、分步配置、规则优化与常见报错排查。</p>
+            <div class="meta-bar"><span>作者：OpenJichang 编辑部</span><span>发布：2027-12-08</span><span>更新：2027-12-12</span></div>
+          </header>
+          <aside class="tldr-box"><h2>TL;DR // 核心要点</h2><ul><li>本教程适用于 规则进阶 平台下的 规则分流 实操场景，零基础按步骤即可完成。</li><li>日常强烈建议使用规则分流模式（Rule），并开启订阅定时自动更新。</li><li>若遇节点全超时，优先核对系统时钟同步与旧代理软件冲突。</li></ul></aside>
+          
+          <div class="prose"><h2 id="s1">一、前置准备与环境要求</h2><ul><li>在 规则进阶 设备上准备官方正版客户端（规则分流），避免使用第三方修改版安装包。</li><li>提前复制好你的机场订阅链接，尚未选购可查阅 <a href="../index.html#brand-matrix">16 大品牌价格流量总表</a>。</li><li>开启系统“自动同步时间”，防止 TLS 握手校验失败。</li></ul><h2 id="s2">二、分步配置操作指南</h2><ol><li><strong>导入订阅</strong>：打开 规则分流，在配置/订阅页粘贴订阅链接并更新。</li><li><strong>选择规则模式（Rule）</strong>：确保国内直连、海外走代理节点。</li><li><strong>测速并锁定节点</strong>：对常用地区执行真连接测速，挑选低延迟稳定节点。</li><li><strong>启用代理与自动更新</strong>：按需开启系统代理或 TUN 模式，并设置每 24 小时定时更新。</li></ol><h2 id="s3">三、验证连通与常见报错处理</h2><div class="table-box"><table><thead><tr><th>常见现象</th><th>排查重点</th><th>解决办法</th></tr></thead><tbody><tr><td>订阅拉取失败</td><td>链接复制不全或网络干扰</td><td>核对链接无多余空格，切换备用订阅域名</td></tr><tr><td>全节点 Timeout</td><td>时钟偏差或防火墙拦截</td><td>校准系统时钟并放行客户端权限</td></tr><tr><td>个别网站打不开</td><td>分流规则未命中或 IP 受限</td><td>查看 Connections 日志并切换同区节点</td></tr></tbody></table></div><p>更多系统化排障步骤见 <a href="routing-rules-and-troubleshooting.html">分流规则与五步断流排障指南</a>。</p></div>
+          <section style="margin-top:2rem;"><h2 id="faq">常见问题</h2><div class="faq-stack"><details class="faq-row"><summary>规则分流 需要一直手动更新订阅吗？</summary><p>不需要，在订阅设置中开启每 24 小时自动更新即可自动同步最新节点。</p></details></div></section>
+          <aside class="note-amber"><strong>信息来源与时效说明</strong>本文基于公开资料与常规使用经验整理，套餐、线路及客户端界面可能随时间调整，请以服务商与软件官方页面为准。（最近核验日期：2027-12-12）</aside>
+        
+          <!-- ARTICLE_NAV_START -->
+          <nav class="article-pager" aria-label="上一篇与下一篇文章">
+            <a class="pager-card" href="router-cpu-memory-tuning.html" rel="prev">
+              <span class="pager-dir">← 上一篇</span>
+              <span class="pager-title">低配路由器运行代理客户端的规则精简与内存优化技巧</span>
+            </a>
+            <a class="pager-card pager-card-next" href="custom-direct-proxy-domains.html" rel="next">
+              <span class="pager-dir">下一篇 →</span>
+              <span class="pager-title">如何手动添加自定义直连域名与强制代理域名规则</span>
+            </a>
+          </nav>
+
+          <section class="cross-links" aria-label="延伸阅读与热门内链">
+            <div class="cross-links-head">
+              <h2>继续探索 · 跨栏目精选推荐</h2>
+              <a href="../index.html#brand-matrix" style="font-size:0.84rem; font-weight:600;">查看 16 大品牌总表 →</a>
+            </div>
+            <div class="cross-grid"><a class="cross-item" href="../rankings/2027-airport-ranking-methodology.html"><small>机场排行</small>2027 16 大机场综合排行榜与价格总览</a><a class="cross-item" href="../reviews/breezenet-2027-deep-review.html"><small>机场测评</small>#1 微风网络 Breezenet 测速与解锁实录</a><a class="cross-item" href="../wiki/protocol-and-multiplier-guide.html"><small>知识库</small>常见代理协议、流量倍率与订阅安全手册</a></div>
+          </section>
+
+          <div class="quick-bar" aria-label="快捷导航">
+            <div class="quick-bar-links">
+              <a class="pill-item" href="index.html">返回使用教程列表</a>
+              <a class="pill-item" href="../index.html">返回首页</a>
+              <a class="pill-item" href="../search.html">站内搜索</a>
+              <a class="pill-item" href="../tags.html">标签索引</a>
+            </div>
+            <a class="pill-item" href="#top">回到顶部 ↑</a>
+          </div>
+          <!-- ARTICLE_NAV_END -->
+        </article>
+        <aside class="side-rail">
+          <nav class="rail-card"><h2>On This Page</h2><ul class="rail-links"><li><a href="#s1">一、前置准备与环境要求</a></li><li><a href="#s2">二、分步配置操作指南</a></li><li><a href="#s3">三、验证连通与常见报错处理</a></li></ul></nav>
+          <div class="rail-card"><h2>Related Docs</h2><ul class="rail-links"><li><a href="../tutorials/custom-direct-proxy-domains.html">如何手动添加自定义直连域名与强制代理域名规则</a></li><li><a href="../tutorials/ai-services-routing-group.html">为 ChatGPT / Claude / Gemini 单独配置固定落地分流组教程</a></li><li><a href="../tutorials/streaming-routing-group.html">为 Netflix / Disney+ / YouTube 配置专用 4K 流媒体策略组</a></li><li><a href="../index.html#brand-matrix">16 大机场价格流量总表</a></li><li><a href="../rankings/2027-airport-ranking-methodology.html">2027 机场综合排行榜</a></li></ul></div>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-row"><span>© 2027 OpenJichang 知识库 (openjichang.blog)</span><nav class="footer-nav"><a href="../index.html">首页</a><a href="index.html">使用教程</a><a href="../tags.html">标签索引</a><a href="../about.html">关于我们</a></nav></div></footer>
+</body>
+</html>

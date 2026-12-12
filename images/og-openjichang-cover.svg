@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="OpenJichang 知识库门户封面图">
+  <rect width="1200" height="630" fill="#111827"/>
+  <rect x="48" y="48" width="1104" height="534" rx="20" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+  <rect x="96" y="100" width="220" height="38" rx="19" fill="#1d4ed8"/>
+  <text x="206" y="125" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">openjichang.blog</text>
+  <text x="96" y="226" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="54" font-weight="800">OpenJichang 知识库门户</text>
+  <text x="96" y="294" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="27">围绕「首选机场推荐」的三栏式文档知识库 · 排行 · 测评 · 教程</text>
+  <g transform="translate(96, 360)" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="600">
+    <rect x="0" y="0" width="150" height="48" rx="8" fill="#0f172a" stroke="#3b82f6"/>
+    <text x="75" y="30" text-anchor="middle" fill="#93c5fd">01 知识库</text>
+    <rect x="168" y="0" width="166" height="48" rx="8" fill="#2563eb"/>
+    <text x="251" y="30" text-anchor="middle" fill="#ffffff">02 机场推荐</text>
+    <rect x="352" y="0" width="160" height="48" rx="8" fill="#0f172a" stroke="#475569"/>
+    <text x="432" y="30" text-anchor="middle" fill="#e2e8f0">03 机场排行</text>
+    <rect x="530" y="0" width="160" height="48" rx="8" fill="#0f172a" stroke="#475569"/>
+    <text x="610" y="30" text-anchor="middle" fill="#e2e8f0">04 机场测评</text>
+    <rect x="708" y="0" width="160" height="48" rx="8" fill="#0f172a" stroke="#475569"/>
+    <text x="788" y="30" text-anchor="middle" fill="#e2e8f0">05 使用教程</text>
+  </g>
+  <text x="96" y="500" fill="#94a3b8" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19">纯 HTML + 原生 CSS · 严格相对路径 · 公开评测口径与核验日期</text>
+</svg>

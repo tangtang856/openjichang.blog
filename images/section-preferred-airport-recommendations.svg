@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="首选机场推荐暗黑科技示意图">
+  <rect width="800" height="450" fill="#09090b"/>
+  <rect x="28" y="28" width="744" height="394" rx="18" fill="#11131a" stroke="#10b981" stroke-opacity="0.4" stroke-width="2"/>
+  <text x="64" y="88" fill="#34d399" font-family="monospace, PingFang SC, sans-serif" font-size="16" font-weight="700">CORE // 首选机场推荐</text>
+  <text x="64" y="140" fill="#f8fafc" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="31" font-weight="800">线路架构 · 晚高峰稳定 · 预算矩阵</text>
+  <g transform="translate(64, 186)" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="0" y="0" width="320" height="72" rx="12" fill="#171a24" stroke="#10b981" stroke-opacity="0.5"/>
+    <text x="20" y="34" fill="#34d399" font-size="17" font-weight="700">01 日常办公 / 远程开发</text>
+    <text x="20" y="57" fill="#94a3b8" font-size="13">IEPL 专线 / 多入口中转 · 月付主力</text>
+    <rect x="348" y="0" width="324" height="72" rx="12" fill="#171a24" stroke="#334155"/>
+    <text x="368" y="34" fill="#f8fafc" font-size="17" font-weight="700">02 4K 流媒体 / 高频流量</text>
+    <text x="368" y="57" fill="#94a3b8" font-size="13">大带宽冗余 · 1x 低倍率节点</text>
+    <rect x="0" y="92" width="320" height="72" rx="12" fill="#171a24" stroke="#334155"/>
+    <text x="20" y="126" fill="#f8fafc" font-size="17" font-weight="700">03 轻量查阅 / 应急备用</text>
+    <text x="20" y="149" fill="#94a3b8" font-size="13">按量不限时 · 异网入口双备</text>
+    <rect x="348" y="92" width="324" height="72" rx="12" fill="#171a24" stroke="#f59e0b" stroke-opacity="0.45"/>
+    <text x="368" y="126" fill="#fbbf24" font-size="17" font-weight="700">04 风险控制底线</text>
+    <text x="368" y="149" fill="#94a3b8" font-size="13">先月付试测 · 警惕低价多年付</text>
+  </g>
+</svg>
